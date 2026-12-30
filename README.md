@@ -6,6 +6,12 @@ Detail-oriented **Information Technology / Computer Science** graduate from **Un
 - **Languages:** Python, PHP, MATLAB, JavaScript, HTML/CSS
 - **Frameworks:** CodeIgniter, Flask
 - **Databases & Tools:** MySQL, VS Code, XAMPP, Jupyter Notebook, Canva, Construct 3
+- 
+### 💼 Experience Highlights
+- **End-to-End SDLC Documentation:** Authored BRS, SRS, and SDS reports translating business workflows into clear functional specs and use cases
+- **Stakeholder Alignment:** Led requirement-gathering workshops, system walkthroughs, and UAT sessions to secure end-user sign-off
+- **Quality Assurance:** Designed structured test cases and test scripts, executing UAT and tracking defects against defined requirements
+
 
 ### 🎯 What I'm Focusing On
 - Strengthening software quality through test cases, documentation, and structured analysis
@@ -14,5 +20,4 @@ Detail-oriented **Information Technology / Computer Science** graduate from **Un
 
 ### 📫 Connect
 - [LinkedIn](https://linkedin.com)
-- [Universiti Teknologi MARA (UiTM)](https://wikipedia.org)
 
